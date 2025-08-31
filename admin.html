@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>لوحة المعلم </h1>
+        <button id="logout-btn">تسجيل الخروج</button>
+    </header>
+    <main class="dashboard-grid">
+        <section class="card">
+            <h3>ترتيب الطلاب</h3>
+            <ol id="ranking-list"></ol>
+        </section>
+        <section class="card">
+            <h3>طلاب يحتاجون إلى دعم</h3>
+            <ul id="at-risk-list"></ul>
+        </section>
+        <!-- <section class="card">
+            <h3>طلاب يحتاجون إلى دعم</h3>
+            <ul id="at-risk-list"></ul>
+        </section> -->
+        <section class="card">
+            <h3>الطلاب المتفوقون</h3>
+            <ul id="high-achiver-list"></ul>
+        </section>
+        <section class="card">
+            <h3> التغذية الراجعة</h3>
+            <select id="student-select"></select>
+            <textarea id="feedback-text" placeholder="أدخل ملاحظاتك الشخصية..."></textarea>
+            <button id="send-feedback-btn">إرسال الملاحظات</button>
+            <p id="feedback-status"></p>
+        </section>
+        </main>
+    <script src="script1.js"></script>
+</body>
+</html>

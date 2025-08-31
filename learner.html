@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learner Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>مرحبًا, <span id="learner-name"></span>!</h1>
+        <button id="logout-btn">تسجيل الخروج</button>
+    </header>
+    <main class="dashboard-grid">
+        <section class="card" id="course-progress">
+            <h3>مستوى التقدم</h3>
+            <div class="progress-bar-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+            <p id="progress-text"></p>
+        </section>
+        <section class="card" id="performance-overview">
+            <h3>الأداء</h3>
+            <div class="performance-metrics">
+                <div class="metric">
+                    <h4>الاختبارات</h4>
+                    <div class="wheel-indicator" id="quiz-performance"></div>
+                </div>
+                <div class="metric">
+                    <h4>الأنشطة</h4>
+                    <div class="wheel-indicator" id="activity-performance"></div>
+                </div>
+            </div>
+        </section>
+        <section class="card" id="lesson-details">
+            <h3>عدد مرات زيارة الدروس</h3>
+            <ul id="lesson-list"></ul>
+        </section>
+         <section class="card" id="ranking">
+            <h3>ترتيبك</h3>
+            <p id="learner-rank">جاري الحساب...</p>
+        </section>
+        <section class="card" id="recommendations">
+            <h3>التوصيات الذكية</h3>
+            <p id="recommendation-text">ركز على الدروس ذات الدرجات المنخفضة في الاختبارات!</p>
+        </section>
+        <section class="card" id="recommendations">
+            <h3>توصيات المعلم</h3>
+            <p id="teacher-recommendation"></p>
+        </section>
+    </main>
+    <script src="script1.js"></script>
+</body>
+</html>

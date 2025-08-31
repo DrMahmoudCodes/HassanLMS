@@ -1,0 +1,101 @@
+/* General Styles */
+:root {
+    --primary-color: #4a90e2;
+    --success-color: #7ed321;
+    --warning-color: #f5a623;
+    --danger-color: #d0021b;
+    --light-grey: #f4f4f4;
+    --dark-grey: #333;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--light-grey);
+    color: var(--dark-grey);
+    margin: 0;
+    padding: 20px;
+}
+
+/* Login Page */
+.login-container {
+    max-width: 400px;
+    margin: 100px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+.input-group { text-align: left; margin-bottom: 20px; }
+input[type="text"], input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+button:hover { background-color: #357ABD; }
+.error { color: var(--danger-color); height: 20px; }
+
+/* Dashboards */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+header h1 { margin: 0; }
+#logout-btn { width: auto; padding: 8px 16px; }
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 20px;
+}
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* Progress Bar */
+.progress-bar-container {
+    width: 100%;
+    background-color: #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.progress-bar {
+    height: 20px;
+    background-color: var(--success-color);
+    width: 0%; /* Updated by JS */
+    transition: width 0.5s ease-in-out;
+}
+
+/* Wheel Indicators */
+.performance-metrics { display: flex; justify-content: space-around; }
+.metric { text-align: center; }
+.wheel-indicator {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 1.5em;
+    font-weight: bold;
+    /* Gradient set by JS */
+}
+
+/* Admin Feedback */
+#feedback-text { width: 95%; height: 60px; margin: 10px 0; }
+#student-select { width: 100%; padding: 8px; margin-bottom: 10px; }
